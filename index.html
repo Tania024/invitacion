@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación a mi cumpleaños - Rosa Vazquez</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes:wght@400&family=Dancing+Script:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Alex+Brush&family=Allura:wght@400&family=Tangerine:wght@400;700&family=Pacifico:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="falling-petals" id="petals"></div>
+  <div class="container">
+    <div class="watercolor-roses"></div>
+    <div class="decorative-flourish"></div>
+
+    <div class="content-wrapper">
+      <!-- Versículo y dedicatoria -->
+      <section class="verse-section">
+        <p class="dedication-text">"Hoy damos gracias a Dios por los 90 años de vida de nuestra querida abuelita, un alma llena de fe, ternura y sabiduría. Cada uno de sus días ha sido un regalo, y su caminar con Dios ha sido ejemplo de amor, fortaleza y bendición para toda la familia."</p>
+      </section>
+
+      <!-- Versículo y dedicatoria -->
+      <section class="verse-section">
+        <p class="dedication-text"> Estaremos felices de que nos acompañes en este día tan especial para ella </p>
+      </section>
+
+
+      <!-- Nombre -->
+      <section class="names-section">
+        <h1 class="bride-groom">Rosa Elvira</h1>
+        <h1 class="bride-groom">Vazquez Brito</h1>
+        <p class="wedding-text">Invitación a sus</p>
+        <h1 class="bride-groom">90</h1>
+        <p class="wedding-text">años</p>
+
+        
+      </section>
+
+      <!-- Detalles del evento -->
+      <section class="event-details">
+        <div class="date-info">
+          <div class="month-day">
+            <div class="month">Octubre</div>
+            <div class="day-section">
+              <div>
+                <div class="day-name">Sábado</div>
+                <div class="day-number">18</div>
+              </div>
+              <div>
+                <div class="year">2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-info">
+          <h3 class="venue-name">Bocadillos y compartir</h3>
+          <p class="time">1:30 PM</p>
+          <p class="venue-address">Canchon con cubierta de indanza</p>
+        </div>
+
+        <div class="venue-info">
+          <h3 class="venue-name">Eucaristía</h3>
+          <p class="time">5:00 PM</p>
+          <p class="venue-address">Iglesia Católica Sagrado Corazón de Jesús</p>
+        </div>
+
+        <div class="venue-info" >
+          <h3 class="venue-name">Evento de celebración</h3>
+          <p class="time">6:30 PM</p>
+          <p class="venue-address">Canchón con cubierta de Indanza</p>
+        </div>
+      </section>
+
+      <!-- Gratitud -->
+      <section class="gratitude-section">
+        <p class="dedication-text">
+          Con gratitud en el corazón, invitamos a familiares y amigos a compartir esta fecha llena de amor y memorias.<br> 
+          Tu presencia será el mejor regalo para nuestra querida abuelita.
+        </p>
+      </section>
+
+      <!-- Carrusel de Galería -->
+<section class="gallery-section">
+  <h2 class="gallery-title">Un recorrido por su hermosa vida</h2>
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <div class="carousel-slide active">
+        <img src="img/fotito4.jpeg" alt="Momento especial 1">
+        <div class="carousel-caption">
+          
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="img/fotito2.jpeg" alt="Momento especial 2">
+        <div class="carousel-caption">
+          
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="img/fotito6.jpeg" alt="Momento especial 3">
+        <div class="carousel-caption">
+          
+        </div>
+      </div>
+    </div>
+    
+    <button class="carousel-nav carousel-prev">&#10094;</button>
+    <button class="carousel-nav carousel-next">&#10095;</button>
+    
+    <div class="carousel-indicators">
+      <span class="carousel-indicator active" data-index="0"></span>
+      <span class="carousel-indicator" data-index="1"></span>
+      <span class="carousel-indicator" data-index="2"></span>
+    </div>
+  </div>
+</section>
+
+      <!-- Botones de acción -->
+      <section class="call-to-action">
+        <p class="cta-text">Haga clic en los botones:</p>
+        <div class="buttons-grid">
+          <div class="action-btn" style="--delay: 1" onclick="openRSVP()">
+            <div class="btn-circle">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span class="btn-label">Confirmar<br>asistencia</span>
+          </div>
+
+          <div class="action-btn" style="--delay: 2" onclick="downloadPDF()">
+            <div class="btn-circle">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 20h14v-2H5v2zm7-18L5.33 9h3.84v4h6.66v-4h3.84L12 2z"/>
+              </svg>
+            </div>
+            <span class="btn-label">Descargar<br>invitación</span>
+          </div>
+
+          <div class="action-btn" style="--delay: 3" onclick="openLocation()">
+            <div class="btn-circle">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <span class="btn-label">Ubicación</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cuenta regresiva -->
+      <section class="countdown-section">
+        <h2 class="countdown-title">Faltan:</h2>
+        <div id="countdown">
+          <span><span id="days">--</span> días</span>
+          <span><span id="hours">--</span> horas</span>
+          <span><span id="minutes">--</span> minutos</span>
+          <span><span id="seconds">--</span> segundos</span>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Modal RSVP -->
+  <div class="modal-overlay" id="rsvpModal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal()">&times;</span>
+      <h3 class="modal-title">Confirmar asistencia</h3>
+      <p>¿Nos acompañas en este día tan especial?</p>
+      <form id="rsvpForm">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="number" name="acompanantes" min="0" max="10" placeholder="N° de acompañantes" required>
+        <div class="modal-buttons">
+          <button type="submit" class="modal-btn primary">¡Sí, estaré allí!</button>
+          <button type="button" class="modal-btn secondary" onclick="closeModal()">No podré asistir</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Librerías -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
